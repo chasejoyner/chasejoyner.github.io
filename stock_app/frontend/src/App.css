@@ -1,0 +1,252 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background: #0d0d1a;
+  color: #e0e0e0;
+  min-height: 100vh;
+}
+
+.app {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+header {
+  text-align: center;
+  padding: 20px 0 30px;
+}
+
+header h1 {
+  font-size: 2rem;
+  color: #4fc3f7;
+  margin-bottom: 4px;
+}
+
+header p {
+  color: #888;
+  font-size: 0.95rem;
+}
+
+.layout {
+  display: flex;
+  gap: 24px;
+}
+
+aside {
+  flex: 0 0 320px;
+}
+
+main {
+  flex: 1;
+  min-width: 0;
+}
+
+/* Form */
+.strategy-form {
+  background: #1a1a2e;
+  border-radius: 12px;
+  padding: 24px;
+  position: sticky;
+  top: 20px;
+}
+
+.strategy-form h2 {
+  font-size: 1.1rem;
+  margin-bottom: 16px;
+  color: #4fc3f7;
+}
+
+.form-group {
+  margin-bottom: 12px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 0.8rem;
+  color: #999;
+  margin-bottom: 4px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 8px 12px;
+  background: #0d0d1a;
+  border: 1px solid #333;
+  border-radius: 6px;
+  color: #e0e0e0;
+  font-size: 0.9rem;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  outline: none;
+  border-color: #4fc3f7;
+}
+
+.form-row {
+  display: flex;
+  gap: 12px;
+}
+
+.form-row .form-group {
+  flex: 1;
+}
+
+.strategy-params {
+  border-top: 1px solid #333;
+  margin-top: 12px;
+  padding-top: 12px;
+}
+
+button[type='submit'] {
+  width: 100%;
+  padding: 12px;
+  background: #4fc3f7;
+  color: #0d0d1a;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 16px;
+  transition: background 0.2s;
+}
+
+button[type='submit']:hover {
+  background: #81d4fa;
+}
+
+button[type='submit']:disabled {
+  background: #333;
+  color: #666;
+  cursor: not-allowed;
+}
+
+/* Metrics */
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.metric-card {
+  background: #1a1a2e;
+  border-radius: 10px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.metric-label {
+  font-size: 0.75rem;
+  color: #888;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.metric-value {
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+/* Charts */
+.chart-container {
+  background: #1a1a2e;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 24px;
+}
+
+.chart-container h3 {
+  font-size: 0.95rem;
+  color: #ccc;
+  margin-bottom: 12px;
+}
+
+/* Trades table */
+.trades-table {
+  background: #1a1a2e;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 24px;
+}
+
+.trades-table h3 {
+  font-size: 0.95rem;
+  color: #ccc;
+  margin-bottom: 12px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  text-align: left;
+  padding: 8px 12px;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  color: #888;
+  border-bottom: 1px solid #333;
+}
+
+td {
+  padding: 8px 12px;
+  font-size: 0.85rem;
+  border-bottom: 1px solid #1f1f3a;
+}
+
+.buy-row td:nth-child(2) {
+  color: #4caf50;
+  font-weight: 600;
+}
+
+.sell-row td:nth-child(2) {
+  color: #f44336;
+  font-weight: 600;
+}
+
+/* Error */
+.error-banner {
+  background: #3e1a1a;
+  border: 1px solid #f44336;
+  border-radius: 8px;
+  padding: 12px 16px;
+  margin-bottom: 20px;
+  color: #f44336;
+}
+
+/* Placeholder */
+.placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 400px;
+  color: #555;
+  font-size: 1.1rem;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .layout {
+    flex-direction: column;
+  }
+  aside {
+    flex: none;
+  }
+  .strategy-form {
+    position: static;
+  }
+}
