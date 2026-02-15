@@ -146,6 +146,30 @@ button[type='submit']:disabled {
   display: flex;
   flex-direction: column;
   gap: 6px;
+  position: relative;
+  cursor: default;
+}
+
+.metric-tooltip {
+  display: none;
+  position: absolute;
+  bottom: calc(100% + 8px);
+  left: 50%;
+  transform: translateX(-50%);
+  background: #2a2a4a;
+  color: #ccc;
+  font-size: 0.75rem;
+  line-height: 1.4;
+  padding: 10px 12px;
+  border-radius: 8px;
+  width: 240px;
+  z-index: 10;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+  pointer-events: none;
+}
+
+.metric-card:hover .metric-tooltip {
+  display: block;
 }
 
 .metric-label {

@@ -29,6 +29,7 @@ STRATEGY_PARAMS = {
 def run_backtest(ticker: str, start_date: str, end_date: str, initial_capital: float, strategy: str, params: dict) -> dict:
     """Run a backtest and return results."""
     # Fetch data
+    print(ticker, start_date, end_date, initial_capital, strategy, params)
     data = yf.download(ticker, start=start_date, end=end_date, progress=False)
     if data.empty:
         raise ValueError(f"No data found for ticker '{ticker}'")

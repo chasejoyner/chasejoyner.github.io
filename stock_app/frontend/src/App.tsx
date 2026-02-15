@@ -15,7 +15,7 @@ export default function App() {
     setLoading(true);
     setError(null);
     try {
-      const response = await axios.post<BacktestResult>('http://localhost:5000/api/backtest', request);
+      const response = await axios.post<BacktestResult>('http://localhost:5001/api/backtest', request);
       setResult(response.data);
     } catch (err: any) {
       setError(err.response?.data?.error || err.message || 'An error occurred');
